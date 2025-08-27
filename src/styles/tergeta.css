@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Judson:ital,wght@0,400;0,700;1,400&family=Lalezar&family=Nerko+One&family=Prosto+One&display=swap');
+.card {
+    border: 1px solid #004a10;
+    border-radius: 8px;
+    padding: 20px 25px;
+    background-color: #004a27;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    font-family: "Judson", serif;
+    font-weight: 400;
+    font-style: italic;
+    margin: 20px;
+    cursor: pointer;
+}
+.card:active{
+  transform: scale(0.99);
+}
+.card-activa{
+  border: 1px solid #60fabc;
+    border-radius: 8px;
+    padding: 20px 25px;
+    background-color: #77ff97;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(100, 255, 80, 0.804);
+    font-family: "Judson", serif;
+    font-weight: 400;
+    font-style: italic;
+    margin: 20px;
+    cursor: pointer;
+    color: #000000;
+  
+}
+.card-activa .card-title {
+  color: #000000;
+}
+.card-activa .card-balance{
+  color: #000000;
+}
+    .card-title {
+      font-size: 23px;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+    .card-balance {
+      font-size: 28px;
+      font-weight: bold;
+      color: #ffffff;
+    }
+@media (max-width: 768px) {
+  .card{
+    width: 50px;
+    font-weight: 300;
+    flex: 0.5;
+    gap: 2px;
+  }
+  .card-balance{
+    font-size: 18px;
+  }
+  .card-title{
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+.unified-container {
+    width: 100%;
+    max-width: 90%;
+    background-color: #ffffff00;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-x: auto; /* Para la tabla en pantallas chicas */
+}
+
+.botones-c {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap; /* 🔑 Para que los botones bajen en celular */
+}
+
+/* Contenedor filtros */
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-end;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #000000;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-label {
+    font-weight: 600;
+    color: #77ff97;
+    font-size: 0.95rem;
+}
+
+.input-pair {
+    display: flex;
+    align-items: center;
+    width: 100%; /* 🔑 que ocupe todo el espacio disponible */
+    max-width: 400px;
+    gap: 8px;
+}
+
+.input-pair input[type="date"],
+.input-pair input[type="number"] {
+    padding: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    flex: 1; /* 🔑 en vez de ancho fijo */
+    min-width: 100px;
+}
+
+.input-pair span {
+    color: #000000;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    overflow-y: auto;
+}
+
+th, td {
+    padding: 16px;
+    border-bottom: 1px solid #000000;
+    white-space: nowrap; /* 🔑 evita que se corte el texto */
+}
+
+th {
+    background-color: #004a27;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #77ff97;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+    .filter-row {
+        flex-direction: column; /* filtros uno debajo del otro */
+        align-items: stretch;
+    }
+
+    .input-pair {
+        flex-direction: column; /* input arriba, span abajo */
+        align-items: flex-start;
+        max-width: 100%;
+    }
+
+    .input-pair input {
+        width: 100%;
+    }
+
+    .botones-c {
+        flex-direction: column; /* botones en columna */
+        gap: 12px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto; /* scroll lateral */
+    }
+}
+
+
